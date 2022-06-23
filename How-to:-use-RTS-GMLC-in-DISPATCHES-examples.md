@@ -1,6 +1,6 @@
 A subset of the RTS-GMLC data (specifically, the CSV files in https://github.com/GridMod/RTS-GMLC/tree/master/RTS_Data/SourceData) are available through the [dispatches-sample-data](https://pypi.org/dispatches-sample-data) Python package (also at gmlc-dispatches/sample-data).
 
-## Importing and using the package in Python code:
+## Importing and using the package in Python code
 
 ```py
 from dispatches_sample_data import rts_gmlc
