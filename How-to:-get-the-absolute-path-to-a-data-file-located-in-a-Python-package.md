@@ -13,7 +13,7 @@ except ImportError:
 
 def main():
     ...
-    with resources.path('initialized_integrated_storage_usc.json') as p:
+    with resources.path("dispatches.models.fossil_case.ultra_supercritical_plant.storage", "initialized_integrated_storage_usc.json") as p:
         path_to_file = Path(p).resolve()
     assert path_to_file.is_file()
     use_data(path_to_file)  # use str(path_to_file) if a string object is required
