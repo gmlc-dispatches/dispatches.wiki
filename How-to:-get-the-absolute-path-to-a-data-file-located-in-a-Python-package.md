@@ -47,3 +47,22 @@ assert data_file_path.is_file()
 
 # you can now use data_file_path or str(data_file_path) as needed
 ```
+
+## Example: data file in temporary directory
+
+In this case, the data file is located inside a directory that is created automatically and therefore cannot be (reliably, or at all) accessed as a Python module.
+
+In this case, use the first available non-temporary base directory available as an "anchor" to build the file path:
+
+```py
+from pathlib import Path
+
+# import the module corresponding to the first non-temporary directory/namespace package
+from dispatches.models.nuclear_case import flowsheets
+
+base_dir_path = Path(flowsheets.__path__[0]).resolve()
+temp_dir_path = base_dir_path / "bidding_plugin_test_multiperiod_nuclear"
+data_file_path = temp_dir_path / "tracker_detail.csv"
+
+assert data_file_path.is_file()
+```
