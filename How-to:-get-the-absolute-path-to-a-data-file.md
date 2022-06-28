@@ -50,7 +50,7 @@ assert data_file_path.is_file()
 
 ## Example: data file in temporary directory
 
-In this case, the data file is located inside a directory that is created automatically and therefore cannot be (reliably, or at all) accessed as a Python module.
+In this case, the data file is located inside a directory that is created automatically at runtime and cannot be (reliably, or at all) accessed as a Python module.
 
 In this case, use the first available non-temporary base directory available as an "anchor" to build the file path:
 
