@@ -26,6 +26,6 @@ for csv_path in sorted(rts_gmlc.path.rglob("*.csv")):
 - If the package is not already specified in `requirements-dev.txt`, it can be installed manually:
 
 ```sh
-pip install dispatches-sample-data==22.06.24
+pip install dispatches-sample-data==22.06.28
 pip install git+https://github.com/gmlc-dispatches/sample-data
 ```
