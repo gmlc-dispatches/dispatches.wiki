@@ -62,7 +62,7 @@ from pathlib import Path
 # import the module corresponding to the first non-temporary directory/namespace package
 from dispatches.models.nuclear_case import flowsheets
 
-base_dir_path = Path(flowsheets.__path__[0]).resolve()
+base_dir_path = Path(flowsheets.__path__._path[0]).resolve()
 temp_dir_path = base_dir_path / "bidding_plugin_test_multiperiod_nuclear"
 data_file_path = temp_dir_path / "tracker_detail.csv"
 
