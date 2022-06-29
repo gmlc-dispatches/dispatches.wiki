@@ -37,7 +37,9 @@ from pathlib import Path
 from dispatches.models.fossil_case.ultra_supercritical_plant import storage
 
 # create a pathlib.Path object pointing to the directory
-dir_path = Path(storage.__path__[0]).resolve()
+dir_path = Path(storage.__path__._path[0]).resolve()
+# if using Python 3.8 and up, the following shorter syntax can be used
+# dir_path = Path(storage.__path__[0]).resolve()
 assert dir_path.is_dir()
 
 # create a pathlib.Path object pointing to the file
