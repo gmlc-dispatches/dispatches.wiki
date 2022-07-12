@@ -21,4 +21,5 @@ Code cells will be skipped in CI if the cell has a cell tag named `nbval-skip`. 
 ## Pre-commit checklist
 
 - [ ] Remove empty cells
+- [ ] Ensure notebook starts with Markdown (text) cell containing a level 1 header/title (i.e. if the title of the notebook is "My notebook", the first line of the Markdown source is `# My notebook`)
 - [ ] Ensure all cells of the notebook have been run in order without errors. To do so from the Jupyter notebook interface, select `Kernel > Restart and run all`
